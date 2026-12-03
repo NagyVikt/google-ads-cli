@@ -221,7 +221,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Star History
 
-<a href="https://github.com/opencue/google-ads-cli/stargazers">
+<a href="https://www.star-history.com/?repos=opencue%2Fgoogle-ads-cli&amp;type=date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/google-ads-cli&amp;type=Date&amp;theme=dark">
     <img alt="GitHub Star History for opencue/google-ads-cli" src="https://api.star-history.com/svg?repos=opencue/google-ads-cli&amp;type=Date">
