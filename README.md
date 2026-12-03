@@ -218,3 +218,12 @@ clear. Read-only command patterns ported from
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Star History
+
+<a href="https://github.com/opencue/google-ads-cli/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/google-ads-cli&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/google-ads-cli" src="https://api.star-history.com/svg?repos=opencue/google-ads-cli&amp;type=Date">
+  </picture>
+</a>
